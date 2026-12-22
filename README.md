@@ -81,6 +81,10 @@ It achieved the highest **ROC-AUC (0.8421)**, **Recall (0.5588)**, and **F1-Scor
 ![Customer Churn & Retention Action Engine Output Result](screenshot/app_screenshot_1.png)
 *Displays the predicted churn probability, risk classification against the chosen business threshold, and targeted retention recommendations (such as contract upgrade incentives, free tech support, loyalty credits, or auto-pay migration).*
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://naresh-churn-retention-engine.streamlit.app/)
+
+**Live Demo:** https://naresh-churn-retention-engine.streamlit.app/
+
 ---
 
 ## Project Structure
@@ -105,3 +109,5 @@ churn-retention-engine/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+
+
