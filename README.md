@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Customer Churn Prediction & Retention Action Engine
 
 An end-to-end, CPU-friendly Machine Learning web application that predicts customer churn probability, explains the primary statistical drivers behind churn risk, and recommends targeted retention actions using a configurable business alert threshold.
